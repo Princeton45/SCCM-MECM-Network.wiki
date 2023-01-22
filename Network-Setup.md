@@ -14,5 +14,5 @@
 
 ## 3. Primary Site Server VM Setup.
 
-* You will now need to repeat the same steps as step [https://github.com/Princeton45/SCCM-MECM-Network/wiki/Network-Setup#2-domain-controller-vm-setup](two), with a few changes. 
+* You will now need to repeat the same steps as step [two](https://github.com/Princeton45/SCCM-MECM-Network/wiki/Network-Setup#2-domain-controller-vm-setup), with a few changes. 
 
