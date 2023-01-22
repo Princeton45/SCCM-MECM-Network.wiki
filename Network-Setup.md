@@ -15,4 +15,5 @@
 ## 3. Primary Site Server VM Setup.
 
 * You will now need to repeat the same steps as step [two](https://github.com/Princeton45/SCCM-MECM-Network/wiki/Network-Setup#2-domain-controller-vm-setup), with a few changes. 
+* Create a new virtual machine called `MECMPS `(MECM is the microsoft configuration manager and PS is Primary Site). This will be the machine that we'll install SCCM/MECM, SQL Database, Microsoft ADK & WinPE. We'll be installing a lot of packages. You will use the same iso as step [two](https://github.com/Princeton45/SCCM-MECM-Network/wiki/Network-Setup#2-domain-controller-vm-setup) and will need to give this machine at least 100gb of space and 10GB of memory. You will need to install the same  `Windows Server 2019 Datacenter (Desktop Experience)` version of Windows and should give the machine a good password. 
 
