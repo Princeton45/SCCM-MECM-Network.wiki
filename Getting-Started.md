@@ -1,0 +1,1 @@
+Below you will find the steps needed to create your SCCM/MECM virtualized environment. It's strongly recommended to go in order, as you cannot complete the further steps without completing prior steps. 
