@@ -26,7 +26,30 @@ Now open `"Network Connections"` on MECMPS server and click your Ethernet adapte
 
 Go to your advanced system settings on MECMPS and change the `member of` status to `Domain` and type in the domain of the network we created in DC01. In my case, it was `itcompanyy.com`. Now type the username and password of the default administrator on the domain and click `ok`.
 
-![](https://cdn.discordapp.com/attachments/1062828435103285318/1062840440304443442/image.png)
+![](https://cdn.discordapp.com/attachments/1066860984087617667/1066885283062231120/image.png)
+
+Now restart the machine and do the same process for the Windows 10 Client. 
+
+## 3. Creating the user accounts.
+
+Now we'll create the user accounts for each of the servers in the domain controller.
+
+![](https://cdn.discordapp.com/attachments/1066860984087617667/1066886270510440478/Capture.PNG)
+
+Open `Active Directory Users and Computers` on DC01. Create an OU titled "MECM Lab" and create each user shown in the user accounts screenshot. When your done, your OU should look like mine.
+
+![](https://cdn.discordapp.com/attachments/1066860984087617667/1066887689498005665/image.png)
+
+Add mecmadmin account to `domain admins ` group since this account will be used to help administer the network. The account will have admin rights to all the domain joined computers.
+
+You need to login to the accounts we just created, lets start with the MECMPS server. Click on `other user` and type `itcompany\mecmadmin` and type the password created for the account. 
+
+![](https://cdn.discordapp.com/attachments/1066860984087617667/1066889293924143224/image.png)
+
+Hit enter and do the same process on Windows 10 client machine but with the `peter` account.
+
+
+
 
 
 
