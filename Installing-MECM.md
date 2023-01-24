@@ -24,4 +24,11 @@ Leave the SMS Provider (FQDN) to the default of `MECMPS.itcompanyy.com`. Now you
 
 Make sure `Install a management point` and `Install a distribution point` are checked. Then you need to let the `prerequisite check` run to see if you still need to download anything for MECM to operate properly.
 
+You can ignore the warning messages and hit `begin install`. The installation can take anywhere from 30 minutes to a couple hours depending on you internet speed.
+
+When it's finished installing, you should have a message that says `core setup has completed`. 
+
+![](https://cdn.discordapp.com/attachments/1062828435103285318/1064009110498070628/image.png)
+
+
 
