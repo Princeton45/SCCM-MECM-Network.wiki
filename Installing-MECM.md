@@ -30,5 +30,11 @@ When it's finished installing, you should have a message that says `core setup h
 
 ![](https://cdn.discordapp.com/attachments/1062828435103285318/1064009110498070628/image.png)
 
+## 3. Core setup complete.
+
+If everything was successful, you should now be able to search for `Configuration Manager Console` in the windows search bar, in which you can then start using SCCM/MECM to administer the entire network. 
+
+Having MECM fully installed now gives us the ability to install the Secondary Site server, which is what we'll be focusing on next. 
+
 
 
